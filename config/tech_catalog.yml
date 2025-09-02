@@ -1,0 +1,31 @@
+technologies:
+  - canonical_name: apache_airflow
+    github_repo: apache/airflow
+    pypi: apache-airflow
+  - canonical_name: dbt
+    github_repo: dbt-labs/dbt-core
+    pypi: dbt-core
+  - canonical_name: apache_spark
+    github_repo: apache/spark
+    pypi: pyspark
+  - canonical_name: pandas
+    github_repo: pandas-dev/pandas
+    pypi: pandas
+  - canonical_name: sqlalchemy
+    github_repo: sqlalchemy/sqlalchemy
+    pypi: SQLAlchemy
+  - canonical_name: great_expectations
+    github_repo: great-expectations/great_expectations
+    pypi: great-expectations
+  - canonical_name: prefect
+    github_repo: PrefectHQ/prefect
+    pypi: prefect
+  - canonical_name: apache_kafka
+    github_repo: apache/kafka
+    pypi: kafka-python
+  - canonical_name: snowflake_connector_python
+    github_repo: snowflakedb/snowflake-connector-python
+    pypi: snowflake-connector-python
+  - canonical_name: duckdb
+    github_repo: duckdb/duckdb
+    pypi: duckdb
